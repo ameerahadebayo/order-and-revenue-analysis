@@ -1,4 +1,13 @@
 # Classic Models: Order Volume and Revenue Analysis
+## Dataset
+
+This project uses the Classic Models sample database.
+
+The database contains information about customers, orders,
+products, employees, and payments.
+
+The SQL database file is available in the `dataset` folder.
+A database export containing the table structures and data is included in the dataset folder.
 
 ## 1. Project Overview
 
